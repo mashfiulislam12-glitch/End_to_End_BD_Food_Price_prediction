@@ -1,0 +1,14 @@
+pandas
+numpy
+scikit-learn
+sqlalchemy
+setuptools
+psycopg2-binary
+python-dotenv
+ipykernel
+matplotlib
+seaborn
+xgboost
+catboost
+optuna
+-e .

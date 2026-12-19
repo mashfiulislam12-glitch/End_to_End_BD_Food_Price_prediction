@@ -1,0 +1,5 @@
+[ 2026-12-19 20:40:19,405 ] 79 root - INFO - data ingestion inintiated
+[ 2026-12-19 20:40:19,405 ] 17 root - INFO - import data from database
+[ 2026-12-19 20:40:19,405 ] 12 root - INFO - loading data from postgresql
+[ 2026-12-19 20:40:19,638 ] 26 root - INFO - data successfully fetched from database
+[ 2026-12-19 20:40:19,638 ] 20 root - INFO - data read successfully

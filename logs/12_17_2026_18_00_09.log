@@ -1,0 +1,2 @@
+[ 2026-12-17 18:00:10,757 ] 12 root - INFO - loading data from postgresql
+[ 2026-12-17 18:00:13,201 ] 26 root - INFO - data successfully fetched from database
